@@ -1,9 +1,9 @@
 # Przemysław Pietrzak
 
 > Full-stack TypeScript engineer based in Warsaw, Poland.
-> I build and operate web applications with React, Next.js, and Node.js,
-> with a focus on backend integrations, legacy modernization, and production releases.
-> I also work with PHP and Symfony on APIs and background jobs.
+> I build and operate applications with React, Next.js, and Node.js/NestJS.
+> My work spans API design, asynchronous processing, third-party integrations,
+> and production releases. I also build and modernize PHP/Symfony systems.
 
 <!-- markdownlint-disable MD033 -->
 <p align="center">
@@ -37,9 +37,9 @@
 </p>
 <!-- markdownlint-enable MD033 -->
 
-## Case study · CASN publishing platform
+## Case study · Modernizing a live publishing system
 
-I helped move an editorial site from Laravel and Blade templates to a Next.js
+I helped move [CASN](https://casn.pl/) from Laravel and Blade templates to a Next.js
 publishing platform. My work covered the CMS integration and production
 release process, including a later move from Strapi to Directus.
 
