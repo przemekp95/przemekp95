@@ -40,8 +40,7 @@
 ## Case study · Modernizing a live publishing system
 
 I helped move [CASN](https://casn.pl/) from Laravel and Blade templates to a Next.js
-publishing platform. My work covered the CMS integration and production
-release process, including a later move from Strapi to Directus.
+publishing platform.
 
 - **Editorial workflow.** I integrated Directus with the existing MySQL content
   tables and kept Next.js reading published content directly from MySQL. This
