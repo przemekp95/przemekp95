@@ -61,6 +61,32 @@ release process, including a later move from Strapi to Directus.
 [CMS pull request](https://github.com/przemekp95/casnnext/pull/317) ·
 [Deployment run](https://github.com/przemekp95/casnnext/actions/runs/33251388912)
 
+## Case study · PP Solutions B2B platform
+
+I developed and maintain a bilingual platform that connects public enquiries
+with internal project and billing workflows.
+
+- **Backend.** I built Fastify modules for enquiries, projects, and billing
+  and kept the OpenAPI contract in sync with the generated TypeScript client
+  used by Next.js. For billing, I separated payment history reads from
+  webhook processing and paginated provider events in the admin panel.
+- **Integrations.** I connected Cal.com to the CRM through signed webhooks.
+  An enquiry reference ties the booking to the right record, and the integration
+  handles rescheduling, cancellations, and repeat delivery. I also moved Polish
+  and English site copy into Payload so it can be edited without an application
+  release, while preserving public URLs.
+- **Production operations.** I added a pre-release check that blocks the
+  switch to the new version if CMS database migrations are pending. I maintain
+  browser smoke tests for the public site, including page rendering and consent
+  behavior.
+
+The public site is live in Polish and English. Production browser checks passed
+at three screen widths. PostgreSQL integration tests covered the booking
+lifecycle and repeated webhook delivery.
+
+[Live IT site](https://it.ppsolutions.com.pl/en) ·
+[Project overview](https://pietrzakprzemyslaw.pl/en)
+
 ## Other selected projects
 
 ### [ORGON — HR system](https://product-web-production-4e4f.up.railway.app/product)
@@ -75,17 +101,6 @@ a Next.js web application, Go tooling, and PostgreSQL.
   backups, and isolated restore drills.
 - Stack: `PHP 8.2+`, `Symfony 7.4`, `Doctrine`, `Messenger`, `Next.js 16`,
   `TypeScript`, `Go`, `PostgreSQL`, `Docker`, `Railway`.
-
-### [PP Solutions — website and platform](https://ppsolutions.com.pl/)
-
-Bilingual B2B platform for presenting services, collecting enquiries,
-and supporting company processes.
-
-- Architecture: modular monolith with capability-aligned modules,
-  application use cases, ports and adapters, and repository interfaces.
-- Contract: OpenAPI is the source of truth for a generated TypeScript client.
-- Stack: `Next.js`, `React`, `TypeScript`, `Fastify`, `PostgreSQL`, `Redis`,
-  `Render`.
 
 ### [Personal portfolio](https://pietrzakprzemyslaw.pl/)
 
@@ -137,6 +152,10 @@ Zintegrowałem Directusa z istniejącą bazą treści MySQL, zachowałem obsług
 starszych adresów plików i wdrożyłem kontrolę wersji aplikacji po publikacji.
 Procedura wdrożenia przywraca poprzednią wersję aplikacji, jeśli kontrola
 gotowości nowej wersji się nie powiedzie.
+
+W PP Solutions rozwijam backend Fastify i kontrakt OpenAPI dla paneli Next.js.
+Połączyłem rezerwacje Cal.com z CRM, przeniosłem treści w obu językach do
+Payload i dodałem kontrolę migracji CMS przed wdrożeniem na produkcję.
 
 Tworzę i wdrażam aplikacje full-stack w TypeScript: React i Next.js
 po stronie frontendu oraz Node.js i NestJS po stronie backendu.
