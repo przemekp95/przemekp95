@@ -6,6 +6,8 @@ third-party integrations, and production releases.
 
 <a href="https://pietrzakprzemyslaw.pl/"><img src="./assets/contact-portfolio.svg" width="14" height="14" alt=""> Portfolio</a> · <a href="https://www.linkedin.com/in/przempietrzak/"><img src="./assets/contact-linkedin.svg" width="14" height="14" alt=""> LinkedIn</a> · <a href="mailto:contact@pietrzakprzemyslaw.pl"><img src="./assets/contact-email.svg" width="14" height="14" alt=""> Email</a>
 
+[Po polsku ↓](#po-polsku)
+
 - **[CASN](#casn--modernizing-a-live-publishing-system)** — CMS migration & production releases
 - **[PP Solutions](#pp-solutions--b2b-platform)** — Backend integrations & production operations
 
