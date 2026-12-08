@@ -4,12 +4,10 @@ Full-stack TypeScript engineer in Warsaw, Poland. I build and operate web
 applications with React, Next.js, and Node.js. My work includes API design,
 third-party integrations, and production releases.
 
-[Portfolio](https://pietrzakprzemyslaw.pl/) ·
-[LinkedIn](https://www.linkedin.com/in/przempietrzak/) ·
-[Email](mailto:contact@pietrzakprzemyslaw.pl)
+<a href="https://pietrzakprzemyslaw.pl/"><img src="./assets/contact-portfolio.svg" width="14" height="14" alt=""> Portfolio</a> · <a href="https://www.linkedin.com/in/przempietrzak/"><img src="./assets/contact-linkedin.svg" width="14" height="14" alt=""> LinkedIn</a> · <a href="mailto:contact@pietrzakprzemyslaw.pl"><img src="./assets/contact-email.svg" width="14" height="14" alt=""> Email</a>
 
-[CASN case study](#casn--modernizing-a-live-publishing-system) ·
-[PP Solutions case study](#pp-solutions--b2b-platform)
+- **[CASN](#casn--modernizing-a-live-publishing-system)** — CMS migration & production releases
+- **[PP Solutions](#pp-solutions--b2b-platform)** — Backend integrations & production operations
 
 ## CASN · Modernizing a live publishing system
 
