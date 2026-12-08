@@ -1,9 +1,9 @@
 # Przemysław Pietrzak
 
-> Full-stack TypeScript Developer based in Warsaw, Poland.
-> I build and deploy web and mobile products with React/Next.js,
-> Node.js/NestJS, React Native/Expo, and Flutter.
-> I also develop PHP/Symfony systems, APIs, integrations, and background jobs.
+> Full-stack TypeScript engineer based in Warsaw, Poland.
+> I build and operate web applications with React, Next.js, and Node.js,
+> with a focus on backend integrations, legacy modernization, and production releases.
+> I also work with PHP and Symfony on APIs and background jobs.
 
 <!-- markdownlint-disable MD033 -->
 <p align="center">
@@ -37,9 +37,31 @@
 </p>
 <!-- markdownlint-enable MD033 -->
 
-## Selected Projects
+## Case study · CASN publishing platform
 
-A representative selection of my work, not a complete project list.
+I helped move an editorial site from Laravel and Blade templates to a Next.js
+publishing platform. My work covered the CMS integration and production
+release process, including a later move from Strapi to Directus.
+
+- **Editorial workflow.** I integrated Directus with the existing MySQL content
+  tables and kept Next.js reading published content directly from MySQL. This
+  lets editors manage content through Directus while the public site serves
+  articles independently of the CMS API. I kept existing media URLs working
+  through a read-only mount for legacy uploads.
+- **Release safety.** I updated the deployment workflow to use immutable
+  application and Nginx images and verify the expected Git revision through
+  the public health endpoint. I added a rollback path that restores the prior
+  application release if the candidate fails its health check.
+- **Result.** The Directus smoke test and production deployment passed. The
+  live health endpoint reported the same revision as the successful deployment.
+
+[Live site](https://casn.pl/) ·
+[Next.js source](https://github.com/przemekp95/casnnext) ·
+[Laravel predecessor](https://github.com/przemekp95/casn2) ·
+[CMS pull request](https://github.com/przemekp95/casnnext/pull/317) ·
+[Deployment run](https://github.com/przemekp95/casnnext/actions/runs/33251388912)
+
+## Other selected projects
 
 ### [ORGON — HR system](https://product-web-production-4e4f.up.railway.app/product)
 
@@ -64,19 +86,6 @@ and supporting company processes.
 - Contract: OpenAPI is the source of truth for a generated TypeScript client.
 - Stack: `Next.js`, `React`, `TypeScript`, `Fastify`, `PostgreSQL`, `Redis`,
   `Render`.
-
-### [CASN — Laravel to Next.js](https://casn.pl/)
-
-Modernization of an editorial Laravel/Blade site into a publishing platform
-built with Next.js and TypeScript.
-
-- Architecture: the editorial CMS feeds a separate MySQL public read model;
-  TypeORM repositories and explicit migrations isolate runtime reads from
-  content editing.
-- Code: [Next.js platform](https://github.com/przemekp95/casnnext) and
-  [Laravel reference implementation](https://github.com/przemekp95/casn2).
-- Stack: `Next.js 16`, `React 19`, `TypeScript`, `Laravel 11`, `PHP 8.3`,
-  `Strapi 5`, `MySQL 8`, `Docker`, `Nginx`.
 
 ### [Personal portfolio](https://pietrzakprzemyslaw.pl/)
 
@@ -122,6 +131,12 @@ integrations, legacy modernization, and distributed web and mobile systems.
 - Location: Warsaw, Poland
 
 ## Po polsku
+
+W CASN pracowałem nad modernizacją serwisu z Laravel/Blade do Next.js.
+Zintegrowałem Directusa z istniejącą bazą treści MySQL, zachowałem obsługę
+starszych adresów plików i wdrożyłem kontrolę wersji aplikacji po publikacji.
+Procedura wdrożenia przywraca poprzednią wersję aplikacji, jeśli kontrola
+gotowości nowej wersji się nie powiedzie.
 
 Tworzę i wdrażam aplikacje full-stack w TypeScript: React i Next.js
 po stronie frontendu oraz Node.js i NestJS po stronie backendu.
