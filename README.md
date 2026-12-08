@@ -8,6 +8,9 @@ third-party integrations, and production releases.
 [LinkedIn](https://www.linkedin.com/in/przempietrzak/) ·
 [Email](mailto:contact@pietrzakprzemyslaw.pl)
 
+[CASN case study](#casn--modernizing-a-live-publishing-system) ·
+[PP Solutions case study](#pp-solutions--b2b-platform)
+
 ## CASN · Modernizing a live publishing system
 
 I helped move CASN from Laravel and Blade to Next.js. The
