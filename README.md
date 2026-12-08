@@ -87,22 +87,7 @@ lifecycle and repeated webhook delivery.
 [Live IT site](https://it.ppsolutions.com.pl/en) ·
 [Project overview](https://pietrzakprzemyslaw.pl/en)
 
-## Other selected projects
-
-### [ORGON — HR system](https://product-web-production-4e4f.up.railway.app/product)
-
-HR system developed in one monorepo with a Symfony API and worker,
-a Next.js web application, Go tooling, and PostgreSQL.
-
-- Architecture: separate command, query, and event buses; infrastructure
-  ports and adapters; transactional outbox with idempotent handlers,
-  retries, and dead-letter states.
-- Delivery: four Railway services, automated CI gates, daily PostgreSQL
-  backups, and isolated restore drills.
-- Stack: `PHP 8.2+`, `Symfony 7.4`, `Doctrine`, `Messenger`, `Next.js 16`,
-  `TypeScript`, `Go`, `PostgreSQL`, `Docker`, `Railway`.
-
-### [Personal portfolio](https://pietrzakprzemyslaw.pl/)
+## [Personal portfolio](https://pietrzakprzemyslaw.pl/)
 
 Bilingual full-stack portfolio with a Next.js frontend, NestJS backend,
 and an asynchronously delivered contact form.
